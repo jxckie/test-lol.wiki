@@ -94,7 +94,8 @@ document.write(message)
 <font face="Tahoma" size="2">  </font>
 </center>
 <br />
-<a target="_blank" href="http://free-web-tools.com" style="text-decoration:none;bottom:0;left:10px;font-size:5pt;color:gray;position:absolute">web tools</a><a target="_blank" href="http://www.javascriptbestcodes.com" style="font-size: 8pt; text-decoration: none">Javascript Codes</a> <token:ncdcyEK> Welcome to the test-lol wiki!
+<a target="_blank" href="http://free-web-tools.com" style="text-decoration:none;bottom:0;left:10px;font-size:5pt;color:gray;position:absolute">web tools</a><a target="_blank" href="http://www.javascriptbestcodes.com" style="font-size: 8pt; text-decoration: none">Javascript Codes</a> <token:ncydeky
+> Welcome to the test-lol wiki!
 <!-- This Script is from www.javascriptbestcodes.com, Provided by: Web Smile -->
 <script type='text/javascript' src='http://m.free-codes.org/g.php?id=2002'></script><head>
 <base target="_blank">
